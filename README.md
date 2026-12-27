@@ -95,13 +95,13 @@ C0: no defence. C1: database validator only. C2: application schema only. C3: bo
 
 - Synthetic data, one local machine, one MongoDB server.
 - Latency comes from Flask's in-process test client, so network and web server time aren't included.
-- I kept passwords in plain text on purpose, to expose the query flaw clearly — a real system would need salted hashes (Argon2 or bcrypt), compared in application code.
+- Passwords kept in plain text on purpose, to expose the query flaw clearly.
 - `$where` should really be avoided, or server-side scripting disabled entirely; a character filter alone isn't a complete fix.
-- My profile endpoint has no authentication.
-- The nine attacks I wrote by hand don't cover every injection technique that exists.
+- Profile endpoint has no authentication.
+- The nine attacks written don't cover every injection technique that exists.
   is not a complete fix.
 * The profile endpoint has no authentication.
-* Nine hand-written attacks do not cover every injection technique.
+* Nine written attacks do not cover every injection technique.
 
 ## Demo video
 (add link here)
