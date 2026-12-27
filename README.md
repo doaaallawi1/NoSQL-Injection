@@ -80,31 +80,10 @@ You are logged in as admin without the password. Stop with Ctrl+C, run
 C0: no defence. C1: database validator only. C2: application schema only. C3: both.
 
 ## Methodology flow
-```mermaid
-flowchart TD
-    A[Define objectives] --> B[Review literature]
-    B --> C[Generate synthetic dataset]
-    C --> D[Build vulnerable Flask API on MongoDB]
-    D --> E{Select configuration C0 to C3}
-    E --> F[Run 9 attacks and 4 normal requests]
-    E --> G[Benchmark at 1k, 10k, 50k users]
-    F --> H[Attack success and legitimate acceptance]
-    G --> I[Median and p95 latency]
-    H --> J[Compare and discuss]
-    I --> J
-```
+![Methodology flow](methodology-flowchart.png)
 
 ## Architecture
-```mermaid
-flowchart LR
-    T[Attack and benchmark scripts] -->|JSON request| V{Request schema}
-    V -->|invalid| R[HTTP 400]
-    V -->|valid or disabled| API[Flask API]
-    API -->|queries| DB[(MongoDB)]
-    API -->|writes| S{jsonSchema validator}
-    S --> DB
-    X[Direct database client] --> S
-```
+![Architecture](architecture-flowchart.png)
 
 ## Limitations
 * Synthetic data, one local machine, one MongoDB server.
