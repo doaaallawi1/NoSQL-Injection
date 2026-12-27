@@ -6,16 +6,15 @@ on your own computer, and never put it on a public server.** All data is synthet
 ## Tools
 | Purpose | Tool |
 |---|---|
-| Database | MongoDB Community Server 8.0 (or Docker) |
+| Database | MongoDB Community Server 8.0 |
 | Viewing data | MongoDB Compass |
-| Language | Python 3.10 or newer |
+| Language | Python |
 | Editor | Visual Studio Code with the Python extension |
 | API / validation | Flask, PyMongo, jsonschema |
 | Graphs | matplotlib |
-| Manual demo | Postman |
-| Diagrams | Mermaid (mermaid.live) or draw.io |
+| Diagrams | draw.io |
 | Repository | GitHub and GitHub Desktop |
-| Video | OBS Studio, uploaded to YouTube as Unlisted |
+| Video | uploaded to YouTube as Unlisted |
 
 ## Setup and run
 
@@ -83,7 +82,7 @@ C0: no defence. C1: database validator only. C2: application schema only. C3: bo
 ![Methodology flow](NoSql.research.drawio.pdf)
 
 ## Architecture
-![Architecture](System architecture.drawio.pdf)
+![Architecture](System.architecture.drawio.pdf)
 
 ## Limitations
 * Synthetic data, one local machine, one MongoDB server.
