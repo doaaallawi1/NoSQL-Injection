@@ -80,7 +80,7 @@ You are logged in as admin without the password. Stop with Ctrl+C, run
 C0: no defence. C1: database validator only. C2: application schema only. C3: both.
 
 ## Methodology flow
-![Methodology flow](methodology-flowchart.png)
+![Methodology flow](https://github.com/doaaallawi1/NoSQL-Injection/blob/main/System%20architecture.drawio.pdf)
 
 ## Architecture
 ![Architecture](architecture-flowchart.png)
