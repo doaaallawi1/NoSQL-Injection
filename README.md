@@ -97,8 +97,6 @@ C0: no defence. C1: database validator only. C2: application schema only. C3: bo
 - Latency comes from Flask's in-process test client, so network and web server time aren't included.
 - Passwords kept in plain text on purpose, to expose the query flaw clearly.
 - `$where` should really be avoided, or server-side scripting disabled entirely; a character filter alone isn't a complete fix.
-- Profile endpoint has no authentication.
-- The nine attacks written don't cover every injection technique that exists.
   is not a complete fix.
 * The profile endpoint has no authentication.
 * Nine written attacks do not cover every injection technique.
