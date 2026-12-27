@@ -83,7 +83,7 @@ C0: no defence. C1: database validator only. C2: application schema only. C3: bo
 ![Methodology flow](NoSql.research.drawio.pdf)
 
 ## Architecture
-![Architecture](architecture-flowchart.png)
+![Architecture](System architecture.drawio.pdf)
 
 ## Limitations
 * Synthetic data, one local machine, one MongoDB server.
